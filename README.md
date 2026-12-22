@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## License
+
+This project is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
